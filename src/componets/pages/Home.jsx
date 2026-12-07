@@ -65,7 +65,6 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Features */}
             <section className="features">
                 <div className="container">
                     <h2 className="features__title">Product was Built Specifically for You</h2>
@@ -86,7 +85,6 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Management */}
             <section className="info">
                 <div className="container info__inner">
                     <div className="info__content">
@@ -113,7 +111,6 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Customer Support */}
             <section className="info info--reverse">
                 <div className="container info__inner">
                     <div className="info__content">
@@ -145,7 +142,6 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Collaborative */}
             <section className="info">
                 <div className="container info__inner">
                     <div className="info__content">
@@ -172,7 +168,6 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Contents Strategies */}
             <section className="strategies">
                 <div className="container">
                     <h2 className="strategies__title">Contents Strategies</h2>
@@ -235,7 +230,6 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* What Clients Say */}
             <section className="reviews">
                 <div className="container">
                     <h2 className="reviews__title">What Clients Say</h2>
@@ -264,7 +258,6 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Join 100 Companies */}
             <section className="join">
                 <div className="container">
                     <div className="join__box">
